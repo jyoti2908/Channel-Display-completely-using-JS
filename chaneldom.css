@@ -1,0 +1,547 @@
+#head {
+    height: 80px;
+    background-color: #EFFFFB;
+    display: flex;
+}
+
+#unordered {
+    list-style: none;
+    display: flex;
+    margin-left: 668px;
+    gap: 37px;
+    margin-top: 29px;
+}
+
+#leftHead {
+    margin-left: -1192px;
+    margin-top: 4px;
+}
+
+#chanellogo {
+    width: 114px;
+    height: 66px;
+}
+
+#imageOne {
+    height: 500px;
+    width: 100%;
+}
+
+#headingTwo {
+    margin-top: -378px;
+    margin-right: 207px;
+    text-align: right;
+    font-size: 31px;
+}
+
+#frag {
+    color: white;
+    margin-right: 325px;
+    text-align: right;
+    margin-top: -19px;
+}
+
+#firstButton {
+    background-color: lightgrey;
+    height: 51px;
+    width: 136px;
+    margin-left: 796px;
+    border: 1px solid black;
+}
+
+
+#imageTwo {
+    height: 460px;
+    width: 41%;
+    float: right;
+    margin-top: -120px;
+}
+
+#headingThree {
+    margin-top: 384px;
+    margin-left: 153px;
+    text-align: left;
+    font-size: 31px;
+}
+
+#content {
+    color: black;
+    margin-left: 155px;
+    text-align: left;
+    margin-top: -2px;
+}
+
+#secondButton {
+    background-color: black;
+    color: white;
+    height: 45px;
+    width: 119px;
+    margin-left: 155px;
+    margin-top: 13px;
+}
+
+#skinCare {
+    text-align: center;
+    margin-top: 190px;
+}
+
+#skinCareContent {
+    text-align: center;
+}
+
+#proOne {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 20px 20px 20px lightgrey;
+    margin-top: 50px;
+}
+
+#proTwo {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 10px 10px 20px antiquewhite;
+}
+
+#proThree {
+    height: 345px;
+    width: 329px;
+    margin-left: 80px;
+    box-shadow: 20px 20px 20px lightgrey;
+}
+
+#proFour {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 20px 20px 20px lightgrey;
+    margin-top: 68px;
+}
+
+#proFive {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 10px 10px 20px antiquewhite;
+}
+
+#proSix {
+    height: 345px;
+    width: 329px;
+    margin-left: 80px;
+    box-shadow: 20px 20px 20px lightgrey;
+}
+
+#proSeven {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 20px 20px 20px lightgrey;
+    margin-top: 68px;
+}
+
+#proEight {
+    height: 345px;
+    width: 329px;
+    margin-left: 69px;
+    box-shadow: 10px 10px 20px antiquewhite;
+}
+
+#proNine {
+    height: 345px;
+    width: 329px;
+    margin-left: 80px;
+    box-shadow: 20px 20px 20px lightgrey;
+}
+
+#mistOne {
+    background-color: greenyellow;
+}
+
+#divFour {
+    background-color: black;
+    height: 455px;
+    margin-top: 80px;
+}
+
+#chanelPro {
+    font-size: xx-large;
+    color: white;
+    text-align: center;
+    padding: 27px;
+    font-weight: 900;
+}
+
+#divFourBlock {
+    display: flex;
+}
+
+#blockOne {
+    background-color: lightcyan;
+    height: 300px;
+    width: 300px;
+    margin-left: 70px;
+}
+
+#blockTwo {
+    background-color: lightcyan;
+    height: 300px;
+    width: 300px;
+    margin-left: 100px;
+}
+
+#blockThree {
+    background-color: lightcyan;
+    height: 300px;
+    width: 300px;
+    margin-left: 100px;
+}
+
+#watchHeading {
+    margin-top: 100px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+#watchContent {
+    text-align: center;
+}
+
+#watchButton {
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 106px;
+    margin-left: 102px;
+    margin-top: 13px;
+}
+
+#erHeading {
+    margin-top: 100px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+#erContent {
+    text-align: center;
+}
+
+#erButton {
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 106px;
+    margin-left: 102px;
+    margin-top: 13px;
+}
+
+#purseHeading {
+    margin-top: 100px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+#purseContent {
+    text-align: center;
+}
+
+#purseButton {
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 106px;
+    margin-left: 102px;
+    margin-top: 13px;
+}
+
+#contact {
+    font-size: xx-large;
+    color: black;
+    text-align: center;
+    padding: 27px;
+}
+
+#divFiveBlock {
+    display: flex;
+}
+
+.firstInput {
+    background-color: orange;
+    color: white;
+    height: 50px;
+}
+
+#firstFive {
+    height: 600px;
+    width: 550px;
+    border: 2px solid whitesmoke;
+
+    margin-left: 30px;
+    box-shadow: 40px 40px 40px grey;
+}
+
+#secondFive {
+    height: 600px;
+    width: 550px;
+    border: 2px solid whitesmoke;
+
+    margin-left: 60px;
+    box-shadow: 40px 40px 40px grey;
+}
+
+#formOne {
+    background-color: peachpuff;
+    height: 54px;
+    width: 371px;
+    text-align: center;
+    font-size: 17px;
+    border-radius: 30px;
+    margin-left: 87px;
+    margin-top: 111px;
+}
+
+#inputOne {
+    border: none;
+    background-color: peachpuff;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 135px;
+}
+
+#inputTwo {
+    border: none;
+    background-color: peachpuff;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 112px;
+}
+
+#inputThree {
+    border: none;
+    background-color: peachpuff;
+    font-size: 18px;
+    margin-top: 15px;
+    margin-left: 138px;
+}
+
+#inputFour {
+    border: none;
+    background-color: peachpuff;
+    font-size: 18px;
+    margin-top: 43px;
+    height: 47px;
+    width: 124px;
+    margin-left: 192px;
+    border-radius: 35px;
+}
+
+
+#formTwo {
+    background-color: peachpuff;
+    color: white;
+    height: 54px;
+    width: 371px;
+    text-align: center;
+    font-size: 17px;
+    border-radius: 30px;
+    margin-left: 87px;
+    margin-top: 30px;
+}
+
+#formThree {
+    background-color: peachpuff;
+    color: white;
+    height: 54px;
+    width: 371px;
+    text-align: center;
+    font-size: 17px;
+    border-radius: 30px;
+    margin-left: 87px;
+    margin-top: 30px;
+}
+
+/*  */
+
+#formButton {
+    background-color: peachpuff;
+    height: 40px;
+    width: 103px;
+    text-align: center;
+    font-size: 17px;
+    border-radius: 30px;
+    margin-top: 40px;
+    margin-left: 220px;
+    border: 1px solid white;
+}
+
+#formFive {
+    background-color: peachpuff;
+    height: 43px;
+    width: 363px;
+    text-align: center;
+    font-size: 17px;
+    border-radius: 30px;
+    margin-top: 40px;
+    margin-left: 88px;
+    border: none;
+}
+
+#map {
+    height: 550px;
+    width: 550px;
+    margin-top: 40px;
+}
+
+#footer {
+    background-color: black;
+    height:380px;
+    display: flex;
+}
+
+#footerOne {
+         margin-left: 67px;
+    margin-top: 73px;
+}
+
+#footerTwo {
+       margin-left: 140px;
+    margin-top: 73px;
+}
+
+#footerThree {
+       margin-left: 138px;
+    margin-top: 73px;
+}
+
+#footerFour {
+      margin-left: 101px;
+    margin-top: 73px;
+}
+
+
+#oneHeading {
+color: white;
+text-align: center;
+}
+
+#twoHeading {
+color: white;
+text-align: center;
+}
+
+#linkHeading {
+color: white;
+text-align: center;
+}
+
+#lastHeading {
+color: white;
+text-align: center;
+}
+
+#oneContent {
+color: white;
+text-align: center;
+font-size: 17px;
+    font-family: ui-serif;
+        margin-top: 31px;
+}
+
+#homeContent{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+        margin-top: 31px;
+}
+
+#galleryContent{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#aboutContent{
+    text-align: center;
+        color: white;
+        font-size: 15px;
+    font-family: ui-serif;
+}
+
+#contactContent{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#servicesContent{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#twitter{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+        margin-top: 31px;
+}
+
+#youtube{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#email{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#tempor{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#addOne{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+        margin-top: 31px;
+}
+
+#addTwo{
+    text-align: center;
+        color: white;
+        font-size: 15px;
+    font-family: ui-serif;
+}
+
+#addThree{
+    text-align: center;
+        color: white;
+        font-size: 17px;
+    font-family: ui-serif;
+}
+
+#end {
+       background-color: #EFFFFB;
+    height: 54px;
+    margin-top: -17px;
+}
+
+#lastpara {
+       text-align: center;
+    padding: 20px;
+}
